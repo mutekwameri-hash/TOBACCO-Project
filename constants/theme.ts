@@ -1,0 +1,32 @@
+export const Colors = {
+  light: {
+    background: '#F7FAFC',
+    cardBackground: '#FFFFFF',
+    text: '#1A202C',
+    textMuted: '#4A5568',
+    border: '#E2E8F0',
+    primary: '#3182CE',
+    success: '#38A169',
+    danger: '#E53E3E',
+    inputBg: '#EDF2F7',
+    advisoryBg: '#C6F6D5',
+    advisoryText: '#22543D',
+    estimateBoxBg: '#EBF8FF',
+    estimateBoxText: '#2B6CB0',
+  },
+  dark: {
+    background: '#0F1322',
+    cardBackground: '#1E2336',
+    text: '#F7FAFC',
+    textMuted: '#A0AEC0',
+    border: '#2D3748',
+    primary: '#63B3ED',
+    success: '#48BB78',
+    danger: '#F56565',
+    inputBg: '#0F1322',
+    advisoryBg: '#22543D',
+    advisoryText: '#FFFFFF',
+    estimateBoxBg: '#2C5282',
+    estimateBoxText: '#EBF8FF',
+  }
+};
